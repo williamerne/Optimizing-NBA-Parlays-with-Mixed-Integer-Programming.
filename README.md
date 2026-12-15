@@ -47,5 +47,5 @@ a CVaR constraint, or larger slates and other sports.
 ## Files
 - `Preprocessing_Final_Project.ipynb`: odds collection, de-vigging, edge
   calculation, parlay generation, and filtering
-- `Gurobi_Final_Project.ipynb`: MIP model, solution, and sensitivity analysis
-- `ISA_634_Final_Report.pdf`: full written report
+- `Gurobi_Final_Project_ISA_634.ipynb`: MIP model, solution, and sensitivity analysis
+- `ISA 634 Final Report.pdf`: full written report
